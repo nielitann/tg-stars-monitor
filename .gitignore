@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.session
+*.session-journal
+*.db
+*.log
+session_backup.txt
